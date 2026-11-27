@@ -57,7 +57,6 @@ export default function News() {
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0e241d]/95 via-[#0e241d]/55 to-[#0e241d]/25" />
-        <div className="absolute inset-x-0 top-0 h-[3px] bg-[#d4a017]" />
 
         <Container className="relative flex h-full flex-col justify-end pb-14">
           <motion.p

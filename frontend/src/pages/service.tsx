@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
-import { motion } from "motion/react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { getServices } from "../data/services";
 import banner1 from "../assets/banner1.png";
 import PageHero from "../components/ui/page-hero";
@@ -12,8 +11,9 @@ import SEO from "../components/seo";
 export default function ServicesPage() {
   const { lang, t } = useLang();
   const services = getServices(lang);
+
   return (
-    <div className="bg-[#f7f5f0]">
+    <div className="bg-white">
       <SEO
         title="Savings & Loan Products"
         description="Explore Waliin SACCO Ltd savings and loan products in Holeta, Ethiopia — personal, social, business, housing, vehicle, and salary-based credit with clear terms."
@@ -27,112 +27,91 @@ export default function ServicesPage() {
       />
 
       <section className="py-16 sm:py-24">
-        <Container className="flex flex-col items-center gap-2">
-          {/* Section label */}
+        <Container>
           <ScrollReveal>
-            <div className="mb-12 text-center">
-              <p className="text-xs font-bold uppercase tracking-widest text-[#d4a017]">
+            <div className="mx-auto max-w-2xl text-center">
+              <span className="inline-block rounded-full bg-[#0e241d]/5 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#0e241d]">
                 {t("whatWeOffer")}
-              </p>
-              <h2 className="mt-2 text-2xl sm:text-3xl font-bold text-[#0e241d]">
+              </span>
+              <h2 className="mt-4 text-3xl font-bold tracking-tight text-[#0e241d] sm:text-4xl">
                 {t("savingsLoanProducts")}
               </h2>
-              <p className="mt-2 text-sm text-[#5d6f68] max-w-xl mx-auto">
+              <p className="mt-3 text-sm leading-relaxed text-[#5d6f68] sm:text-base">
                 {t("servicesIntro")}
               </p>
             </div>
           </ScrollReveal>
 
-          {/* Cards grid — slightly larger cards + more breathing room */}
-          <div className="mx-auto grid w-full max-w-5xl grid-cols-1 items-center justify-items-center gap-7 sm:grid-cols-3 lg:grid-cols-2">
+          <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((service, i) => {
               const Icon = service.icon;
               return (
-                <ScrollReveal
-                  key={service.id}
-                  delay={(i % 4) * 0.07}
-                  className="w-full"
-                >
-                  <motion.div
-                    whileHover={{ y: -10, scale: 1.02 }}
-                    transition={{ type: "spring", stiffness: 280, damping: 20 }}
-                    className="group relative mx-auto w-full max-w-[520px] overflow-hidden rounded-2xl shadow-md hover:shadow-2xl transition-shadow duration-300"
-                    style={{ height: 360 }} // was 300 → larger cards
+                <ScrollReveal key={service.id} delay={(i % 4) * 0.06} className="h-full">
+                  <Link
+                    to={`/services/${service.id}`}
+                    className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#e6e0d6] bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#d4a017]/50 hover:shadow-lg hover:shadow-[#0e241d]/5"
                   >
-                    {/* Clickable image area */}
-                    <Link to={`/services/${service.id}`} className="absolute inset-0 z-0">
-                      {/* Background image */}
+                    {/* Image */}
+                    <div className="relative h-48 overflow-hidden bg-[#f7f5f0]">
                       {service.image ? (
                         <img
                           src={service.image}
                           alt={service.title}
                           loading="lazy"
-                          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                         />
                       ) : (
                         <div className="absolute inset-0 bg-[#0e241d]" />
                       )}
-
-                      {/* Gradient overlay — deepens a bit more on hover */}
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#0e241d]/95 via-[#0e241d]/55 to-[#0e241d]/15 transition-opacity duration-300 group-hover:opacity-95" />
-
-                      {/* Top accent bar */}
-                      <div className="absolute inset-x-0 top-0 h-1.5 bg-[#d4a017] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500" />
-                    </Link>
-
-                    {/* Icon */}
-                    <div className="absolute top-6 left-6 z-10">
-                      <motion.div
-                        whileHover={{ scale: 1.12, rotate: 4 }}
-                        className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#d4a017]/90 backdrop-blur-sm shadow-md group-hover:scale-110 transition-transform duration-300"
-                      >
-                        <Icon
-                          className="h-6 w-6 text-white"
-                          strokeWidth={1.75}
-                        />
-                      </motion.div>
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#0e241d]/30 to-transparent" />
                     </div>
 
-                    {/* Content */}
-                    <div className="absolute inset-x-0 bottom-0 z-10 p-6">
-                      <p className="text-[11px] font-bold uppercase tracking-widest text-[#d4af5a] mb-1.5">
-                        {service.subtitle}
-                      </p>
-
-                      <h3 className="text-lg font-bold text-white leading-snug group-hover:text-[#f5e6b8] transition-colors duration-300">
-                        {service.title}
-                      </h3>
-                      {/* CTA row */}
-                      <div className="mt-5 flex items-center justify-end">
-                        <Link
-                          to="/contact"
-                          className="inline-flex h-8 items-center rounded-full bg-[#d4a017] px-4 text-xs font-bold text-white opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 hover:bg-[#d4af5a] hover:scale-105 active:scale-95"
-                        >
-                            {t("apply")}
-                        </Link>
+                    {/* Icon badge — overlaps image and body */}
+                    <div className="relative z-10 -mt-5 px-6">
+                      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#eab308] to-[#d4a017] shadow-md ring-4 ring-white">
+                        <Icon className="h-5 w-5 text-white" strokeWidth={1.75} />
                       </div>
                     </div>
-                  </motion.div>
+
+                    {/* Body */}
+                    <div className="flex flex-1 flex-col px-6 pb-6 pt-4">
+                      <p className="text-[11px] font-bold uppercase tracking-widest text-[#d4a017]">
+                        {service.subtitle}
+                      </p>
+                      <h3 className="mt-1.5 text-lg font-bold leading-snug text-[#0e241d]">
+                        {service.title}
+                      </h3>
+                      <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-[#5d6f68]">
+                        {service.description}
+                      </p>
+
+                      <div className="mt-auto flex items-center justify-between pt-4">
+                        <span className="text-xs font-semibold text-[#0e241d]">
+                          {service.interestRate}
+                        </span>
+                        <span className="inline-flex items-center gap-1 text-xs font-bold text-[#d4a017] transition-transform duration-200 group-hover:translate-x-0.5">
+                          {t("learnMore")}
+                          <ArrowUpRight size={13} />
+                        </span>
+                      </div>
+                    </div>
+                  </Link>
                 </ScrollReveal>
               );
             })}
           </div>
 
           {/* Bottom CTA */}
-          <ScrollReveal delay={0.2}>
+          <ScrollReveal delay={0.15}>
             <div className="mt-16 flex flex-col items-center gap-3 text-center">
-              <p className="text-sm text-[#5d6f68]">
-                {t("unsureProduct")}
-              </p>
-              <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.98 }}>
-                <Link
-                  to="/contact"
-                  className="inline-flex h-12 items-center gap-2 rounded-full bg-yellow-500 px-8 text-sm font-bold text-white hover:bg-[#16382e] transition-colors"
-                >
-                  {t("talkToUs")}
-                  <ArrowRight size={15} />
-                </Link>
-              </motion.div>
+              <p className="text-sm text-[#5d6f68]">{t("unsureProduct")}</p>
+              <Link
+                to="/contact"
+                className="inline-flex h-11 items-center gap-2 rounded-full bg-[#0e241d] px-7 text-sm font-bold text-white transition-colors hover:bg-[#1a3a30]"
+              >
+                {t("talkToUs")}
+                <ArrowRight size={15} />
+              </Link>
             </div>
           </ScrollReveal>
         </Container>
