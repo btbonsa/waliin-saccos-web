@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { useLang } from "../context/LanguageContext";
 
 const SITE_NAME = "Waliin SACCO Ltd";
-const BASE_URL = "https://waliin-saccos-web.vercel.app";
+const BASE_URL = "https://www.walinsaccos.com";
 const DEFAULT_OG_IMAGE = `${BASE_URL}/og-image.png`;
 
 function setMeta(attr: "name" | "property", key: string, content: string) {
