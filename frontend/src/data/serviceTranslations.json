@@ -1,3 +1,4 @@
+
 {
   "en": {
     "qusanna-fi-liqii": {
@@ -189,7 +190,7 @@
           "limit": "እስከ 120,000 ብር"
         }
       ],
-      "interestRate": "7% ለአዋቂዎች / 10.5% ለህፃናት",
+      "interestRate": "12% – 15.5%",
       "tenure": "2–5 ዓመታት",
       "savingsPercent": "25%"
     },
@@ -215,7 +216,7 @@
           "limit": "ከ 800,000 በላይ እስከ1,000,000 ብር"
         }
       ],
-      "interestRate": "7%",
+      "interestRate": "14%",
       "tenure": "4–6+ ወራት",
       "savingsPercent": "25%"
     },
@@ -241,7 +242,7 @@
           "limit": "ከ 1,500,000 በላይ እስከ 2,000,000 ብር"
         }
       ],
-      "interestRate": "9%",
+      "interestRate": "14.5%",
       "tenure": "5–6+ ወራት",
       "savingsPercent": "30%"
     },
@@ -267,7 +268,7 @@
           "limit": "እስከ 2,000,000 ብር"
         }
       ],
-      "interestRate": "8.5%",
+      "interestRate": "15.5%",
       "tenure": "6+ ወራት",
       "savingsPercent": "30%"
     },
@@ -283,7 +284,7 @@
           "limit": "እስከ 2,000,000 ብር"
         }
       ],
-      "interestRate": "10%",
+      "interestRate": "14.5%",
       "tenure": "6+ ወራት",
       "savingsPercent": "30%"
     },
@@ -299,7 +300,7 @@
           "limit": "እስከ 1,000,000 ብር"
         }
       ],
-      "interestRate": "9.5%",
+      "interestRate": "14.5%",
       "tenure": "4–6+ ወራት",
       "savingsPercent": "30%"
     },
@@ -320,7 +321,7 @@
           "limit": "እስከ 300,000 ብር"
         }
       ],
-      "interestRate": "7.5%",
+      "interestRate": "14%",
       "tenure": "2–4+ ወራት",
       "savingsPercent": "25%"
     },
@@ -336,7 +337,7 @@
           "limit": "እስከ 1,500,000 ብር"
         }
       ],
-      "interestRate": "8%",
+      "interestRate": "14.5%",
       "tenure": "5+ ወራት",
       "savingsPercent": "25%"
     }
@@ -347,7 +348,7 @@
       "subtitle": "Qusanna fi Liqii",
       "description": "Yeroo maraan qusaaatii fi liqii miseensummaa argachuu dandeessa. Qusannoon dirqamaatii fi fedhii 7% nama tokkoo fi 10.5% daa’immanii kenna.",
       "overview": "Miseensonni karaa adda addaan qusachuun liqii argachuu ni dandeessu. WALIIN SACCO qusannoon dirqamaatii fi fedhii nama gurguddoo 7% fi daa’immanii 10.5% kaffata.",
-      "interestRate": "Dhibentaa 7% / 10.5%",
+      "interestRate": "Dhibentaa 12% – 15.5%",
       "tenure": "Waggaa 2–5",
       "savingsPercent": "25%"
     },
@@ -356,7 +357,7 @@
       "subtitle": "Qusanna Hawaasummaa",
       "description": "Qusannoon yeroo hundaaf 25% ta’ee liqii hawaasummaa ni banaata.",
       "overview": "Miseensonni 25% qusannoo itti fufaa qabaatanii liqii hawaasummaa argachuu ni dandeessu. Hangam liqii argatan qusannoo sadarkaa isaanii irratti hundaa’a.",
-      "interestRate": "Dhibentaa 7%",
+      "interestRate": "Dhibentaa 14%",
       "tenure": "Ji’a 4–6+",
       "savingsPercent": "25%"
     },
@@ -365,7 +366,7 @@
       "subtitle": "Qusannoo Daldalaa fi Liqii",
       "description": "Daldalaa keessan 30% qusannoo itti fufaa waliin guddadhaa.",
       "overview": "Miseensonni 30% qusannoo itti fufaa qabaatanii liqii daldalaa argachuu ni dandeessu. Hangam liqii argatan qusannoo sadarkaa isaanii irratti hundaa’a.",
-      "interestRate": "Dhibentaa 9%",
+      "interestRate": "Dhibentaa 14.5%",
       "tenure": "Ji’a 5–6+",
       "savingsPercent": "30%"
     },
@@ -374,7 +375,7 @@
       "subtitle": "Qusannoo Manaa fi Liqii",
       "description": "Manaa haaromsuuf, ijaaruuf yookaan bituuf qusaaatii 30% irra caalaa 6 ji’aaf ta’ee liqii manaa argachuu dandeessa.",
       "overview": "Miseensonni ji’a 6 ykn isaa ol 30% qusannoo itti fufaa qaban liqii manaa argachuu ni dandeessu.",
-      "interestRate": "Dhibentaa 8.5%",
+      "interestRate": "Dhibentaa 15.5%",
       "tenure": "Ji’a 6+",
       "savingsPercent": "30%"
     },
@@ -383,7 +384,7 @@
       "subtitle": "Liqii Konkolaataa",
       "description": "Ji’a ja’a booda 30% qusannoo itti fufaa qabaatanii konkolaataa bituu dandeessu, hanga 2,000,000 ETB.",
       "overview": "Miseensonni ji’a 6 ykn isaa ol 30% qusannoo itti fufaa qaban liqii konkolaataa bituuf argachuu ni dandeessu.",
-      "interestRate": "Dhibentaa 10%",
+      "interestRate": "Dhibentaa 14.5%",
       "tenure": "Ji’a 6+",
       "savingsPercent": "30%"
     },
@@ -392,7 +393,7 @@
       "subtitle": "Liqii Baajaajii",
       "description": "Gara hojii daldalaa qophaa’eetti baajaajii baay’ee qisaatii fi liqii hanga 1,000,000 ETB.",
       "overview": "Miseensonni ji’a 4 hanga 6 ykn isaa ol 30% qusannoo itti fufaa qaban baajaajii bituuf liqii argachuu ni dandeessu.",
-      "interestRate": "Dhibentaa 9.5%",
+      "interestRate": "Dhibentaa 14.5%",
       "tenure": "Ji’a 4–6+",
       "savingsPercent": "30%"
     },
@@ -401,7 +402,7 @@
       "subtitle": "Liqii Mindaa",
       "description": "Miseensota hojjechaa jiranaf liqii baankii mindaa irratti hundaa’e, liqii yaaddoo tasaa dabalatee.",
       "overview": "Miseensonni dhaabbata adda addaa keessatti hojjechaa jiran liqii yaaddoo tasaa hanga ji’a afurii mindaa qulqullee argachuu ni dandeessu.",
-      "interestRate": "Dhibentaa 7.5%",
+      "interestRate": "Dhibentaa 14%",
       "tenure": "Ji’a 2–4+",
       "savingsPercent": "25%"
     },
@@ -410,7 +411,7 @@
       "subtitle": "Qusannaa fi Liqii Ogeeyyii",
       "description": "Ogeeyyii waggaa shan ol tajaajileef saayinsii yookaan daldalaaf liqii kennama.",
       "overview": "Miseensonni waggaa shan fi isaa ol tajaajile, daldala mataa isaanii jalqabuu fi babal’isuuf liqii argachuu ni dandeessu.",
-      "interestRate": "Dhibentaa 8%",
+      "interestRate": "Dhibentaa 14.5%",
       "tenure": "Ji’a 5+",
       "savingsPercent": "25%"
     }

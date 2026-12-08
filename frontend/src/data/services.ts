@@ -68,6 +68,7 @@ export const SERVICES: ServiceDetail[] = [
         desc: "Miseensaa qusannoo dirqamaa qarshii 500.00 (dhibba shan) ji'a ji'an wallit fufee niqusataa. Qusanna baasii kan goodhamuu yoomu miseens dhabaticha galakisan ta'a.",
       },
       {
+        
         name: "Qusannoo Feedhii",
         desc: "Misseensi Qusannoo feedhii murtee mataa isaatin ama barbadee waldaa biratt qusachuu ni danda'a. Yeroo kamiyuu baasii gochuun nidandamaa.",
       },
@@ -98,7 +99,7 @@ export const SERVICES: ServiceDetail[] = [
     overview:
       "Miseensi ama liqii liqeeffatu keesaa qusanna itti fufiiinsaan %25 qusachuudhan liqii hawaasummaa ni argata. Daangaan liqii sadarkaa qusannaa irratti hundaa'a.",
     icon: UserRoundSearch,
-    interestRate: "Dhibentaa 7%",
+    interestRate: "Dhibentaa 14%",
     tenure: "Ji'a 4 – 6+",
     savingsPercent: "25%",
     tiers: [
@@ -117,7 +118,7 @@ export const SERVICES: ServiceDetail[] = [
     overview:
       "Miseensa ama liqii liqeeffatu keesaa qusanna itti fufiiinsaan %30 qusannadhan turee liqii daldalaa ni argata. Daangaan liqii sadarkaa qusannaa irratti hundaa'a.",
     icon: Building2,
-    interestRate: "Dhibentaa 9%",
+    interestRate: "Dhibentaa 14.5%",
     tenure: "Ji'a 5 – 6+",
     savingsPercent: "30%",
     tiers: [
@@ -136,7 +137,7 @@ export const SERVICES: ServiceDetail[] = [
     overview:
       "Miseensi manaa haaromsuuf, ijaruuf, ykn bitiif ama liqeefatuu keesaa qusanna itti fufiiinsaan %30 ji'a 6 fi isaa ol qusannadhan turee liqii manaa ni argata.",
     icon: Home,
-    interestRate: "Dhibentaa 8.5%",
+    interestRate: "Dhibentaa 15.5%",
     tenure: "Ji'a 6+",
     savingsPercent: "30%",
     tiers: [
@@ -155,7 +156,7 @@ export const SERVICES: ServiceDetail[] = [
     overview:
       "Miseensi ama liqeefatuu keesaa qusanna itti fufiiinsaan %30 ji'a 6 fi isaa ol qusate liqii bittaa konkolaataa ni argata.",
     icon: Truck,
-    interestRate: "Dhibentaa 10%",
+    interestRate: "Dhibentaa 14.5%",
     tenure: "Ji'a 6+",
     savingsPercent: "30%",
     tiers: [
@@ -172,7 +173,7 @@ export const SERVICES: ServiceDetail[] = [
     overview:
       "Baajaajii garaa garaa (milaa sadii kan qaban) bituf qusana %30 ji'a 4 hanga ji'a 6 fi isaa ol qusate liqii baajaajii ni argata.",
     icon: Bike,
-    interestRate: "Dhibentaa 9.5%",
+    interestRate: "Dhibentaa 14.5%",
     tenure: "Ji'a 4 – 6+",
     savingsPercent: "30%",
     tiers: [
@@ -189,7 +190,7 @@ export const SERVICES: ServiceDetail[] = [
     overview:
       "Hojjettoon dhaabbata garaa garaa irraa miseensa ta'aniif wan attatamaa isaan qunameef liqii hatattamaa mindaa qulqulluu ji'a afurii argachuu ni danda'u.",
     icon: BadgeEuro,
-    interestRate: "Dhibentaa 7.5%",
+    interestRate: "Dhibentaa 14%",
     tenure: "Ji'a 2 – 4+",
     savingsPercent: "25%",
     tiers: [
@@ -207,7 +208,7 @@ export const SERVICES: ServiceDetail[] = [
     overview:
       "Miseensooni hojii kanaan duraa irratti qacaaramani waggoota shanii fi isaa ol tajaajilan yoo ta'e muuxannoo seecteericharaa argattanin dhaabata / biizineesii mataa isaan jalqabuu fi babal'isuuf liqii ni argatu.",
     icon: Briefcase,
-    interestRate: "Dhibentaa 8%",
+    interestRate: "Dhibentaa 14.5%",
     tenure: "Ji'a 5+",
     savingsPercent: "25%",
     tiers: [
