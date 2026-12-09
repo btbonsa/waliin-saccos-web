@@ -165,7 +165,7 @@ export default function Navbar() {
     );
 
   return (
-    <>
+    <div className="sticky top-0 z-50">
       {/* Top Bar: Brand gold/yellow with deep forest green text */}
       <aside aria-label="Contact and social links" className="bg-yellow-400 text-[#0e241d]">
         <div className="mx-auto flex h-9 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -199,7 +199,7 @@ export default function Navbar() {
       </aside>
 
       {/* Main Sticky Header */}
-      <header className="sticky top-0 z-50 border-b border-[#e6e0d6]/80 bg-white/95 backdrop-blur-md">
+      <header className="border-b border-[#e6e0d6]/80 bg-white/95 backdrop-blur-md">
         <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           {/* Brand Logo */}
           <Link to="/" onClick={closeMenu} className="group flex shrink-0 items-center gap-3">
@@ -423,6 +423,6 @@ export default function Navbar() {
           )}
         </AnimatePresence>
       </header>
-    </>
+    </div>
   );
 }

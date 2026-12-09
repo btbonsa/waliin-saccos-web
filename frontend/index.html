@@ -71,7 +71,7 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "FinancialService",
+        "@type": ["FinancialService", "LocalBusiness"],
         "@id": "https://www.walinsaccos.com/#organization",
         "name": "Waliin SACCO Ltd",
         "alternateName": "Walin SACCO",
@@ -79,22 +79,36 @@
         "url": "https://www.walinsaccos.com/",
         "logo": "https://www.walinsaccos.com/icon-512.png",
         "image": "https://www.walinsaccos.com/og-image.png",
-        "telephone": "+251911915610",
+        "telephone": ["+251911915610", "+251911025946"],
         "email": "hailudelesa16@gmail.com",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "44, Around Vision Fund microfinance",
           "addressLocality": "Holeta",
           "addressRegion": "Oromia",
+          "postalCode": "30805",
           "addressCountry": "ET"
         },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 9.0437,
+          "longitude": 38.4778
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=Waliin+SACCO+Holeta+Ethiopia",
         "areaServed": {
           "@type": "City",
           "name": "Holeta"
         },
         "availableLanguage": ["English", "Afaan Oromoo", "Amharic"],
-        "priceRange": "$$",
-        "openingHours": "Mo-Sa 08:00-17:00",
+        "priceRange": "ETB",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "08:00",
+            "closes": "17:00"
+          }
+        ],
         "sameAs": [
           "https://www.facebook.com/share/p/1LvS29g9Jk/",
           "https://tiktok.com/@waliinsacco",
